@@ -1,0 +1,12 @@
+name: validate-ledger
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  validate-ledger:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install jsonschema
+      - run: python3 tools/validate_ledger.py
