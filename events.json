@@ -14736,8 +14736,8 @@
       "summary": "Dated September 10, 2026, NHTSA issued a Special Order in AQ26002 requiring Tesla to provide sworn answers by September 30, 2026 on the process and technical data behind Cybercab’s FMVSS self-certification after commercial service began September 3. The order restates that manufacturers may not issue a certification if, exercising reasonable care, they have reason to know it is false or misleading. Local archive copy saved under filings/.",
       "sources": [
         {
-          "url": "filings/nhtsa-aq26002-special-order-2026-09-10.pdf",
-          "publisher": "NHTSA Special Order, AQ26002 (Cybercab FMVSS Certification), dated September 10, 2026 (local archive)",
+          "url": "https://www.autoevolution.com/pdf/news_attachements/nhtsa-escalates-an-investigation-into-tesla-cybercab-s-lack-of-controls-threatens-legal-action-275674.pdf",
+          "publisher": "NHTSA Special Order, AQ26002 (Cybercab FMVSS Certification), dated September 10, 2026 (original source)",
           "accessed": "2026-09-22",
           "kind": "primary"
         },
@@ -15284,8 +15284,8 @@
           "kind": "primary"
         },
         {
-          "url": "filings/nhtsa-dp26010-opening-resume-2026-10-09.pdf",
-          "publisher": "NHTSA ODI resume, DP26010 (local archive)",
+          "url": "https://static.nhtsa.gov/odi/inv/2026/INOA-DP26010-19159.pdf",
+          "publisher": "NHTSA ODI resume, DP26010 (original source)",
           "accessed": "2026-10-12",
           "kind": "primary"
         },
@@ -15554,8 +15554,8 @@
           "kind": "primary"
         },
         {
-          "url": "filings/tesla-def14a-2026-10-19.htm",
-          "publisher": "Tesla 2026 DEF 14A (local archive)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm",
+          "publisher": "Tesla 2026 DEF 14A (original source)",
           "accessed": "2026-10-20",
           "kind": "primary"
         },

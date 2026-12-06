@@ -60,8 +60,8 @@
         ],
         "sources": [
           {
-            "url": "filings/nhtsa-aq26002-special-order-2026-09-10.pdf",
-            "publisher": "NHTSA Special Order, AQ26002 (Cybercab FMVSS Certification), dated September 10, 2026 (local archive)",
+            "url": "https://www.autoevolution.com/pdf/news_attachements/nhtsa-escalates-an-investigation-into-tesla-cybercab-s-lack-of-controls-threatens-legal-action-275674.pdf",
+            "publisher": "NHTSA Special Order, AQ26002 (Cybercab FMVSS Certification), dated September 10, 2026 (original source)",
             "kind": "primary"
           },
           {
@@ -608,8 +608,8 @@
             "kind": "primary"
           },
           {
-            "url": "filings/nhtsa-dp26010-opening-resume-2026-10-09.pdf",
-            "publisher": "NHTSA ODI resume, DP26010 (local archive)",
+            "url": "https://static.nhtsa.gov/odi/inv/2026/INOA-DP26010-19159.pdf",
+            "publisher": "NHTSA ODI resume, DP26010 (original source)",
             "kind": "primary"
           },
           {
@@ -794,8 +794,8 @@
             "kind": "primary"
           },
           {
-            "url": "filings/tesla-def14a-2026-10-19.htm",
-            "publisher": "Tesla 2026 DEF 14A (local archive)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm",
+            "publisher": "Tesla 2026 DEF 14A (original source)",
             "kind": "primary"
           },
           {
