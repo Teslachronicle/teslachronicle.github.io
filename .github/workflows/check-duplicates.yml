@@ -1,0 +1,11 @@
+name: check-duplicates
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  check-duplicates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/check_duplicates.py

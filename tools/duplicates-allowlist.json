@@ -1,0 +1,27 @@
+[
+  {
+    "paths": [
+      "stories/2026-11-25/assets/fraunces-v5.woff2",
+      "stories/2026-11-27-emag/assets/fraunces-v5.woff2",
+      "v5/fonts/fraunces-v5.woff2",
+      "weekly/share/assets/fraunces-v5.woff2"
+    ],
+    "reason": "Each stories/<date>/ and weekly/share/ folder is a self-contained bundle (the generator renders its front.png/card.png from it with relative assets/ URLs). Sharing one font file needs a generator change first."
+  },
+  {
+    "paths": [
+      "stories/2026-11-25/assets/inter-v5.woff2",
+      "stories/2026-11-27-emag/assets/inter-v5.woff2",
+      "v5/fonts/inter-v5.woff2",
+      "weekly/share/assets/inter-v5.woff2"
+    ],
+    "reason": "Same as fraunces-v5.woff2: self-contained story and share bundles."
+  },
+  {
+    "paths": [
+      "stories/2026-11-25/assets/unifraktur-maguntia.woff2",
+      "stories/2026-11-27-emag/assets/unifraktur-maguntia.woff2"
+    ],
+    "reason": "Same as fraunces-v5.woff2: each story folder is self-contained."
+  }
+]
