@@ -1,0 +1,11 @@
+name: check-media
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  check-media:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/check_media.py
