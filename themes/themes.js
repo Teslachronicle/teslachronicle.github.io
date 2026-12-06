@@ -25,7 +25,6 @@
   var reduce = root.matchMedia ? root.matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
   var svgCache = {}, listeners = [], current = null, seq = 0;
 
-  // Resolve art/ next to this script, so it works from /themes/demo.html and from /timeline.html alike.
   var base = (function () {
     var s = doc && (doc.currentScript || [].slice.call(doc.getElementsByTagName('script')).filter(function (x) { return /themes\.js(\?|$)/.test(x.src); })[0]);
     return s && s.src ? s.src.replace(/themes\.js(\?.*)?$/, '') : 'themes/';

@@ -541,7 +541,7 @@ html[data-company="tesla"] .hero.has-photo h1 span { color: #ff6b7d; }
     var end = p.targetEnd || p.targetDate;
     return "\u201c" + p.promiseTarget + "\u201d" + (end ? " \u2192 read as " + fmtTarget(end) + (p.promiseSaidDate && !/\d{4}/.test(p.promiseTarget) ? " (said " + fmtIso(p.promiseSaidDate) + ")" : "") : " (too vague to date, so no target given)");
   }
-  // THE SOURCE TIER RULE, same as the app (app/sources.py tier(); test_v6.py keeps these lists identical):
+  // THE SOURCE TIER RULE:
   // 1. a record domain (courts and dockets, governments and regulators, the company's own site) is Primary, whatever the ledger's kind says;
   // 2. otherwise the ledger's kind "primary" is Primary (e.g. the speaker's own post on X);
   // 3. otherwise a social domain is Social (a lead, not proof); 4. otherwise News.
