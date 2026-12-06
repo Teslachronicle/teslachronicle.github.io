@@ -17466,9 +17466,9 @@
           "kind": "primary"
         }
       ],
-      "image": "none",
+      "image": null,
       "confidence": "high",
-      "phase": "announce",
+      "phase": "announcement",
       "status": "announced-pending",
       "statusNote": "Logged late on 2026-11-25; the November 10 check missed it. Preorders only; no ship date or price was stated in the post. US preorders by invitation as of November 23 (@Starlink).",
       "relatedIds": []
@@ -18230,7 +18230,7 @@
           "kind": "secondary"
         }
       ],
-      "image": "none",
+      "image": null,
       "confidence": "medium",
       "statusNote": "Date is the order date (November 20) as read by TeslaNorth from the posted first page, which also bears a November 23 court stamp; announced November 24. Award amount and terms not shown.",
       "relatedIds": []
@@ -18283,9 +18283,9 @@
           "kind": "primary"
         }
       ],
-      "image": "none",
+      "image": null,
       "confidence": "high",
-      "phase": "announce",
+      "phase": "announcement",
       "status": "rolling-out",
       "statusNote": "Ashok Elluswamy said the first wave began Nov 21; Elon Musk said on Nov 20 that v15 goes to wide release next month. The 25x figure is Tesla's own claim.",
       "relatedIds": []
@@ -18320,7 +18320,7 @@
           "kind": "secondary"
         }
       ],
-      "image": "none",
+      "image": null,
       "confidence": "high",
       "statusNote": "The forgone amount is reported, not stated by NTIA's page: about $738 million (Teslarati, Quartz) versus about $636 million (Telecompetitor, citing administration officials). State adoption is pending; Broadband Breakfast reported that some states were caught by surprise.",
       "relatedIds": []
